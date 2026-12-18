@@ -6,7 +6,7 @@
 
 BARK is a command-line tool for analysing low-complexity regions and amino acid compositional bias in protein sequences. It provides a SEG mode and a background-aware BARK mode based on Kullback-Leibler (KL) divergence. The accompanying analysis workflow compares SEG-related outputs and analyses sequence windows across a non-redundant Swiss-Prot dataset.
 
-> **Status:** This README describes the supplied `BARK_1.4.py` and companion scripts. The Python command-line interfaces and a small synthetic example were checked. On the user-supplied Swiss-Prot30 FASTA, the old and v4 scripts produced identical window tables with W=12 in SEG mode (byte comparison). The external SEG comparison and complete R workflow remain to be tested. The Word usage guide describes this script version, but its description of BARK defaults needs correction: see the threshold table below.
+> **Status:** This README describes the supplied `BARK_1.4.py` and companion scripts. The Python command-line interfaces and a small synthetic example were checked. On the user-supplied Swiss-Prot30 FASTA, the old and v4 scripts produced identical window tables with W=12 in SEG mode (byte comparison). Both R scripts were run by the project author on the full window-level dataset and reported to reproduce the expected figures and results. The external SEG comparison outcome remains to be documented. See the tested R environment below.
 
 ## Repository contents
 
@@ -20,7 +20,7 @@ The following layout reflects the supplied repository listing. Run the commands 
 | `additional_scripts/compare_SEG_outputs.py` | Compares output files produced by two SEG workflows. |
 | `additional_scripts/script_clean_fasta.py` | Cleans a FASTA dataset and writes accepted and rejected sequences. |
 | `additional_scripts/script_aa.py` | Calculates amino acid frequencies and sequence lengths. |
-| `Script_BARK_part_1.R`, `Script_BARK_part_2.R` | R analysis scripts. Their inputs, outputs and execution order must be checked. |
+| `Script_BARK_part_1.R`, `Script_BARK_part_2.R` | R analysis scripts for reproducing the project results and figures. |
 | [BARK_README.txt](BARK_README.txt) | Original, historical record of the 2026 data preparation and analysis workflow. Restore this file at the root. |
 | [BARK_examples_interest_guide.docx](BARK_examples_interest_guide.docx) | Original v4 example guide. Restore it at the root and correct its description of BARK defaults. |
 | `DATA/` | Input and clustering data, frequency tables, SEG comparison files and window scores. The two large FASTA files are split into three parts each under `DATA/cut_data/`; see reconstruction below. |
@@ -34,10 +34,10 @@ Large data and figure files listed below may need to be distributed through a se
 - Python 3. The supplied Python scripts import standard-library modules only. `BARK_1.4.py` uses `dataclasses` and postponed annotations; Python 3.7 or later is required, but the full supported version range has not been tested.
 - MMseqs2 for clustering the sequence dataset.
 - An external SEG executable for the reference SEG analysis.
-- R and the packages `data.table`, `ggplot2`, `ggh4x`, `patchwork`, `hexbin` and `scales` for downstream analyses and figures; `grid` is part of base R. Package versions have not been established.
+- R and the packages `data.table`, `ggplot2`, `ggh4x`, `patchwork`, `hexbin` and `scales` for downstream analyses and figures; `grid` is part of base R. The versions used for the reproduction test are listed below.
 - `curl` for downloading the input dataset.
 
-Record the versions used for the published analysis. If a `requirements.txt` or R environment file is added, verify that it reflects the actual dependencies. Python's `argparse` module is part of the standard library.
+Record the versions used for any subsequent analysis. If a `requirements.txt` or R environment file is added, verify that it reflects the actual dependencies. Python's `argparse` module is part of the standard library.
 
 ## Quick start
 
@@ -232,7 +232,21 @@ source("Script_BARK_part_1.R")
 source("Script_BARK_part_2.R")
 ```
 
-This is the apparent analysis order, not an independently validated end-to-end reproduction. Review state-dependent blocks, package versions, threshold choices and output files before using these scripts in batch mode. The listing identifies input and output files, but their contents and the full R execution were not available for verification.
+The project author reports that both scripts were executed on the full window-level dataset and reproduced the expected figures and results. The exact comparison criteria and byte-level identity were not established here. Output values can depend on the input file, script version, R and package versions, and selected thresholds. These scripts overwrite files in `RESULTS/` and `FIGURES/`; run them in a separate working copy.
+
+### R environment used for the reproduction test
+
+| Software | Version |
+| --- | --- |
+| R | 4.5.2 (2025-10-31) |
+| data.table | 1.18.2.1 |
+| ggplot2 | 4.0.4 |
+| ggh4x | 0.3.1 |
+| patchwork | 1.3.2 |
+| hexbin | 1.28.5 |
+| scales | 1.4.0 |
+
+These are the versions reported for the successful reproduction test, not necessarily minimum supported versions.
 
 ## Methodological notes
 
