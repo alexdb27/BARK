@@ -254,11 +254,11 @@ The supplied code uses logarithms in base 2. Its normalized complexity is entrop
 
 ## Data, results and reproducibility
 
-The two large FASTA files are supplied as parts in `DATA/cut_data/`; reconstruction is described above. The per-window score table `DATA/08_all_windows_scores.tsv` (approximately 2.6 GB) exceeds GitHub's ordinary per-file limit and will be deposited on Zenodo.
+The two large FASTA files are supplied as parts in `DATA/cut_data/`; reconstruction is described above. The per-window score table `DATA/08_all_windows_scores.tsv` (approximately 2.6 GB) exceeds GitHub's ordinary per-file limit and has a Zenodo DOI.
 
-**Zenodo record: [https://zenodo.org/records/TODO](https://zenodo.org/records/TODO)** (placeholder; replace with the actual record URL after deposit).
+**Dataset DOI: [10.5281/zenodo.25394912](https://doi.org/10.5281/zenodo.25394912)**. Availability depends on the Zenodo record's publication and access settings.
 
-After the Zenodo deposit is available, download `08_all_windows_scores.tsv` and place it in the repository's `DATA/` directory. The R analysis scripts expect the exact path `DATA/08_all_windows_scores.tsv`. The Zenodo link is not active until the deposit has been created and its actual URL has replaced the placeholder.
+After the Zenodo deposit is available, download `08_all_windows_scores.tsv` and place it in the repository's `DATA/` directory. The R analysis scripts expect the exact path `DATA/08_all_windows_scores.tsv`. A reserved DOI may not resolve until the Zenodo record is published; file access depends on its visibility settings.
 
 For each input dataset, report its source, release or download date, number of sequences, filtering steps, and checksum. For each result, identify the input, code version, parameters and script that generated it. Include a small example and expected outputs, and provide access to the full input data, tables and figures in the repository or a versioned archive as appropriate.
 
@@ -280,9 +280,9 @@ Wootton JC, Federhen S. Statistics of local complexity in amino acid sequences a
 
 ## Citation
 
-For the software, please use the citation metadata in [CITATION.cff](CITATION.cff). The first planned repository release is version 1.0.0; the main script is named `BARK_1.4.py`. The filename and repository release version are separate identifiers. Its repository URL and DOI will be added when available.
+For the software, please use the citation metadata in [CITATION.cff](CITATION.cff). The first planned repository release is version 1.0.0; the main script is named `BARK_1.4.py`. The filename and repository release version are separate identifiers. The repository is [alexdb27/BARK](https://github.com/alexdb27/BARK); a separate software DOI can be added if available.
 
-The associated manuscript, *BARK: a background-aware framework for detecting low-complexity compositionally biased regions in proteins*, is in preparation. Its citation will be added when available. The Zenodo dataset record for `DATA/08_all_windows_scores.tsv` is [to be added](https://zenodo.org/records/TODO); this placeholder is not an active record or DOI.
+The associated manuscript, *BARK: a background-aware framework for detecting low-complexity compositionally biased regions in proteins*, is in preparation. Its citation will be added when available. The dataset DOI for `DATA/08_all_windows_scores.tsv` is [10.5281/zenodo.25394912](https://doi.org/10.5281/zenodo.25394912).
 
 ## Licensing
 
@@ -295,4 +295,4 @@ Project-generated data and results are intended to be made available under **CC 
 Alexandre G. de Brevern  
 Email: [alexandre.debrevern@u-pariscite.fr](mailto:alexandre.debrevern@u-pariscite.fr)
 
-The repository is planned for [alexdb27](https://github.com/alexdb27), with a link from [DSIMB](https://github.com/DSIMB). The exact repository URL will be added once created.
+The repository is [alexdb27/BARK](https://github.com/alexdb27/BARK), with a link from [DSIMB](https://github.com/DSIMB) planned.
