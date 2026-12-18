@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BARK in your research, please cite this software."
+title: "BARK: Background-Aware Compositional Bias Detection in Protein Sequences"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "de Brevern"
+    given-names: "Alexandre G."
+    affiliation: "Université Paris Cité and Université de la Réunion, INSERM, EFS, BIGR U1134, DSIMB Bioinformatics team, F-75015 Paris, France"
+    orcid: "https://orcid.org/0000-0001-7112-5626"

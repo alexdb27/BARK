@@ -1,0 +1,10 @@
+BARK threshold derived from SEG low-complexity proportion
+=========================================================
+
+Total valid SEG windows: 28034103
+Low-complexity SEG windows (window_entropy <= 2.5): 2930321
+Percentage of SEG low-complexity windows: 10.453%
+
+Target proportion used for BARK upper tail: 10.453%
+Computed BARK threshold (thr_kl): 1.684211
+Observed percentage of windows with window_bark_kl >= thr_kl: 10.453%

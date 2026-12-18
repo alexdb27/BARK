@@ -1,0 +1,6 @@
+Input FASTA           : DATA/03-swissprot30_rep_seq_clean.fasta
+Number of proteins    : 67788
+Total protein length  : 28777670
+Total AA20 residues   : 28777670
+AA frequency file     : DATA/04-swissprot30_rep_seq_clean_aa_freq.tsv
+Protein length file   : DATA/04-swissprot30_rep_seq_clean_lengths.tsv

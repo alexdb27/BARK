@@ -1,0 +1,6 @@
+Input FASTA      : DATA/02-swissprot30_rep_seq.fasta
+Valid FASTA      : DATA/03-swissprot30_rep_seq_clean.fasta
+Rejected FASTA   : DATA/03-swissprot30_rep_seq_rejected.fasta
+Total sequences  : 68483
+Valid sequences  : 67788
+Rejected entries : 695

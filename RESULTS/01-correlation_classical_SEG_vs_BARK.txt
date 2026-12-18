@@ -1,0 +1,4 @@
+Correlation analysis between classical SEG and BARK
+--------------------------------------------------
+
+The Pearson correlation coefficient between the classical SEG (entropy score) and the BARK (KL-based score) was -0.854005, indicating the strength and direction of their linear association. The corresponding Spearman correlation coefficient was -0.778002, reflecting the strength and direction of their rank-based monotonic association.

@@ -1,0 +1,8 @@
+Total files       : 67788
+Identical         : 67176
+Different         : 612
+Missing reference : 0
+Missing new       : 0
+Summary TSV       : DATA/07_compare_full_summary.tsv
+Details file      : DATA/07_compare_full_details.txt
+Diff file         : DATA/07_compare_full_diff.txt

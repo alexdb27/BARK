@@ -1,0 +1,18 @@
+.DS_Store
+__MACOSX/
+~$*
+
+# Complete FASTA files reconstructed from DATA/cut_data
+DATA/01-swissprot_reviewed_2026_04_04.fasta
+DATA/02-swissprot30_all_seqs.fasta
+
+# Large score table to be deposited on Zenodo
+DATA/08_all_windows_scores.tsv
+
+# Original large PDFs replaced by PNG versions
+FIGURES/Plot_01.pdf
+FIGURES/Plot_02.pdf
+FIGURES/Plot_06.pdf
+
+# macOS metadata files
+._*

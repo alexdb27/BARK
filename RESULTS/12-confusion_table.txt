@@ -1,0 +1,11 @@
+Confusion table
+                
+                 Low_complexity    Other
+  Low_complexity        1941079   989242
+  Other                  989248 24114534
+
+Percentage table (% of all windows)
+                
+                 Low_complexity     Other
+  Low_complexity       6.923992  3.528709
+  Other                3.528731 86.018568
