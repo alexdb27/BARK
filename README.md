@@ -4,6 +4,10 @@
 
 # BARK: Background-Aware Compositional Bias Detection in Protein Sequences
 
+**Project stabilization and testing date:** 19 December 2026.
+
+The BARK logo was created from a photograph of Snoopy, our wire-haired dachshund. Follow Snoopy on [Instagram](https://www.instagram.com/snoopy_le_teckel).
+
 BARK is a command-line tool for analysing low-complexity regions and amino acid compositional bias in protein sequences. It provides a SEG mode and a background-aware BARK mode based on Kullback-Leibler (KL) divergence. The accompanying analysis workflow compares SEG-related outputs and analyses sequence windows across a non-redundant Swiss-Prot dataset.
 
 > **Status:** The author tested the pipeline on a cloned repository. A rerun produced the same cleaned protein sequences as the historical dataset, although their order differed. Window-score tables agreed per sequence; the external SEG comparison reproduced the historical summary. Both R scripts were reported to reproduce the expected figures and results. Details and limits are given below.
@@ -279,6 +283,8 @@ For each input dataset, report its source, release or download date, number of s
 Archive the original input snapshot rather than relying solely on a live database query. Check redistribution conditions for third-party inputs and software. Include versioned links or a DOI if an external archive is used.
 
 ### Reproducibility checks
+
+The project was stabilized and the tests described below were completed on 19 December 2026.
 
 The cleaned historical and rerun FASTA files contained the same 67,788 unique identifiers and identical sequences for each identifier, although their sequence order differed. The rerun used MMseqs2 `18-8cc5c`; the historical MMseqs2 version has not been established.
 
