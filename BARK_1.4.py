@@ -1,6 +1,25 @@
 #!/usr/bin/env python3
 """
-seg_bark.py
+BARK_1.4.py
+
+BARK: Background-Aware Compositional Bias Detection in Protein Sequences
+
+Author: Alexandre G. de Brevern
+Affiliation: Université Paris Cité and Université de la Réunion, INSERM,
+    EFS, BIGR U1134, DSIMB Bioinformatics team, F-75015 Paris, France
+Contact: alexandre.debrevern@u-pariscite.fr
+ORCID: https://orcid.org/0000-0001-7112-5626
+Project stabilization and testing date: 19 December 2026
+
+Associated manuscript (in preparation):
+    BARK: a background-aware framework for detecting low-complexity
+    compositionally biased regions in proteins
+
+SEG provenance:
+    The SEG mode includes a Python adaptation of the SEG implementation by
+    John C. Wootton and Scott Federhen, downloaded from NCBI in April 2026:
+    https://ftp.ncbi.nlm.nih.gov/pub/seg/seg/
+    Wootton JC, Federhen S. Computers & Chemistry. 1993;17:149-163.
 
 Unified command-line tool for:
   1) classical SEG-like low-complexity detection
