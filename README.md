@@ -6,11 +6,11 @@
 
 BARK is a command-line tool for analysing low-complexity regions and amino acid compositional bias in protein sequences. It provides a SEG mode and a background-aware BARK mode based on Kullback-Leibler (KL) divergence. The accompanying analysis workflow compares SEG-related outputs and analyses sequence windows across a non-redundant Swiss-Prot dataset.
 
-> **Status:** This README describes the supplied `BARK_1.4.py` and companion scripts. The Python command-line interfaces and a small synthetic example were checked. On the user-supplied Swiss-Prot30 FASTA, the old and v4 scripts produced identical window tables with W=12 in SEG mode (byte comparison). Both R scripts were run by the project author on the full window-level dataset and reported to reproduce the expected figures and results. The external SEG comparison outcome remains to be documented. See the tested R environment below.
+> **Status:** The author tested the pipeline on a cloned repository. A rerun produced the same cleaned protein sequences as the historical dataset, although their order differed. Window-score tables agreed per sequence; the external SEG comparison reproduced the historical summary. Both R scripts were reported to reproduce the expected figures and results. Details and limits are given below.
 
 ## Repository contents
 
-The following layout reflects the supplied repository listing. Run the commands from the `BARK/` repository root. The two documentation files are not in the supplied listing: add them at the repository root to activate the links below.
+Run commands from the `BARK/` repository root unless otherwise indicated. The historical notes and example guide are included at the repository root.
 
 | File or directory | Purpose |
 | --- | --- |
@@ -21,19 +21,19 @@ The following layout reflects the supplied repository listing. Run the commands 
 | `additional_scripts/script_clean_fasta.py` | Cleans a FASTA dataset and writes accepted and rejected sequences. |
 | `additional_scripts/script_aa.py` | Calculates amino acid frequencies and sequence lengths. |
 | `Script_BARK_part_1.R`, `Script_BARK_part_2.R` | R analysis scripts for reproducing the project results and figures. |
-| [BARK_README.txt](BARK_README.txt) | Original, historical record of the 2026 data preparation and analysis workflow. Restore this file at the root. |
-| [BARK_examples_interest_guide.docx](BARK_examples_interest_guide.docx) | Original v4 example guide. Restore it at the root and correct its description of BARK defaults. |
+| [BARK_README.txt](BARK_README.txt) | Historical record of the 2026 data preparation and analysis workflow, with paths adapted to the repository. |
+| [BARK_examples_interest_guide.docx](BARK_examples_interest_guide.docx) | Example commands and output descriptions for `BARK_1.4.py`. |
 | `DATA/` | Input and clustering data, frequency tables, SEG comparison files and window scores. The two large FASTA files are split into three parts each under `DATA/cut_data/`; see reconstruction below. |
 | `RESULTS/` | Statistical summaries, confusion tables and amino-acid analysis tables. |
 | `FIGURES/` | Figures generated during the R analyses. |
 
-Large data and figure files listed below may need to be distributed through a separate archive. Their location and retrieval instructions must be documented before release.
+The large per-window table is distributed separately on Zenodo, as described below.
 
 ## Requirements
 
 - Python 3. The supplied Python scripts import standard-library modules only. `BARK_1.4.py` uses `dataclasses` and postponed annotations; Python 3.7 or later is required, but the full supported version range has not been tested.
 - MMseqs2 for clustering the sequence dataset.
-- An external SEG executable for the reference SEG analysis.
+- An external SEG executable for the reference SEG analysis. SEG source is available from the [NCBI SEG distribution](https://ftp.ncbi.nlm.nih.gov/pub/seg/seg/); obtain or compile an executable appropriate for your platform and specify its local path. BARK does not include that executable.
 - R and the packages `data.table`, `ggplot2`, `ggh4x`, `patchwork`, `hexbin` and `scales` for downstream analyses and figures; `grid` is part of base R. The versions used for the reproduction test are listed below.
 - `curl` for downloading the input dataset.
 
@@ -80,7 +80,7 @@ python BARK_1.4.py input.fasta 12 1.7 1.4 --mode bark \
   --segments-out bark_segments.tsv --background-out bark_background.tsv
 ```
 
-Supported primary formats are `report`, `masked`, `window-table`, `seg-classic`, `seg-bark-simple` and `seg-bark-residue-scores`. Window tables contain both entropy and KL values in either mode, whereas `window_active_score` depends on the selected mode. `seg-classic` emulates the historical text layout; the result of a comparison with an external SEG executable has not been supplied.
+Supported primary formats are `report`, `masked`, `window-table`, `seg-classic`, `seg-bark-simple` and `seg-bark-residue-scores`. Window tables contain both entropy and KL values in either mode, whereas `window_active_score` depends on the selected mode. `seg-classic` emulates the historical text layout. The full-file comparison of the external SEG executable with `BARK_initial.py` is described below; it does not establish equivalence for all options or for `BARK_1.4.py` segmentation.
 
 The built-in background consists of fixed Swiss-Prot-like frequencies; their precise source and release are not documented in the code. `--background-out` records the normalized values used. A custom TSV may be supplied using `--background-tsv`, with an amino-acid column such as `aa` and a frequency column such as `normalized_frequency`; all 20 standard amino acids must be present. Supply strictly positive, finite frequencies: the code does not fully validate positivity and zero values may cause a division error.
 
@@ -181,7 +181,7 @@ python additional_scripts/run_seg_per_sequence.py \
   --seg-bin /path/to/seg
 ```
 
-Replace `/path/to/seg` with the local executable. Record its origin, version and parameters. The historical workflow used a local macOS executable outside the project directory; that path is not portable.
+Download SEG source from the [NCBI SEG distribution](https://ftp.ncbi.nlm.nih.gov/pub/seg/seg/) and obtain or compile an executable compatible with your operating system. Replace `/path/to/seg` with its local path. Record the source, version and parameters. The reproduction test used a macOS executable outside the repository; that local path is not portable. The external SEG executable is required for the reference comparison, not for running BARK alone.
 
 ### 6. Run BARK's SEG mode
 
@@ -206,7 +206,7 @@ python additional_scripts/compare_SEG_outputs.py \
   > DATA/07-summary.txt
 ```
 
-The available listing includes `DATA/07_compare_full_summary.tsv`, `DATA/07_compare_full_details.txt` and `DATA/07_compare_full_diff.txt`. Inspect these files to report the actual comparison outcome; no result is inferred from filenames. The supplied per-sequence output directories are stored as `05_seg_outputs.zip` and `06_SEG_classical_outputs.zip`; extract them in a working copy before comparing without recomputation.
+In the reproduction test, the external SEG and `BARK_initial.py` outputs were compared as complete files for 67,788 sequences: 67,176 were identical, 612 differed, and none were missing. The new comparison summary table was byte-identical to the historical summary table. Inspection of selected differences showed actual changes in segment boundaries; the 612 cases have not all been characterized. Full-file differences may also include formatting differences. This test concerns `BARK_initial.py`, not full segmentation equivalence for `BARK_1.4.py`. The per-sequence output directories are supplied as `05_seg_outputs.zip` and `06_SEG_classical_outputs.zip`; extract them in a working copy before comparing without recomputation.
 
 ### 8. Calculate window scores
 
@@ -270,13 +270,21 @@ The supplied code uses logarithms in base 2. Its normalized complexity is entrop
 
 The two large FASTA files are supplied as parts in `DATA/cut_data/`; reconstruction is described above. The per-window score table `DATA/08_all_windows_scores.tsv` (approximately 2.6 GB) exceeds GitHub's ordinary per-file limit and has a Zenodo DOI.
 
-**Dataset DOI: [10.5281/zenodo.25394912](https://doi.org/10.5281/zenodo.25394912)**. Availability depends on the Zenodo record's publication and access settings.
+**Dataset DOI: [10.5281/zenodo.25394912](https://doi.org/10.5281/zenodo.25394912)**.
 
-After the Zenodo deposit is available, download `08_all_windows_scores.tsv` and place it in the repository's `DATA/` directory. The R analysis scripts expect the exact path `DATA/08_all_windows_scores.tsv`. A reserved DOI may not resolve until the Zenodo record is published; file access depends on its visibility settings.
+Download `08_all_windows_scores.tsv` from the Zenodo record and place it in the repository's `DATA/` directory. The R analysis scripts expect the exact path `DATA/08_all_windows_scores.tsv`.
 
 For each input dataset, report its source, release or download date, number of sequences, filtering steps, and checksum. For each result, identify the input, code version, parameters and script that generated it. Include a small example and expected outputs, and provide access to the full input data, tables and figures in the repository or a versioned archive as appropriate.
 
 Archive the original input snapshot rather than relying solely on a live database query. Check redistribution conditions for third-party inputs and software. Include versioned links or a DOI if an external archive is used.
+
+### Reproducibility checks
+
+The cleaned historical and rerun FASTA files contained the same 67,788 unique identifiers and identical sequences for each identifier, although their sequence order differed. The rerun used MMseqs2 `18-8cc5c`; the historical MMseqs2 version has not been established.
+
+For a window size of 12, 1,042 proteins are shorter than the window and do not produce rows in `window-table`. The remaining 66,746 proteins produced 28,034,103 windows. The historical and rerun tables had identical headers and row counts. A SHA-256 comparison of each contiguous protein group found matching window rows for all 66,746 identifiers, with no missing or repeated groups; the ordering of protein groups differed. This is a per-protein comparison rather than byte identity of the complete files.
+
+Both R scripts were run against the full table and the project author reported that they reproduced the expected figures and results; exact bytewise equivalence of the R outputs was not established. The external SEG versus `BARK_initial.py` comparison is described in step 7. These checks do not establish that the segment outputs from `BARK_1.4.py` are identical to the external SEG outputs.
 
 ## Author and affiliation
 
@@ -300,7 +308,7 @@ The associated manuscript, *BARK: a background-aware framework for detecting low
 
 ## Licensing
 
-The project author has selected **CeCILL 2.1** for the BARK contributions, subject to confirmation of the provenance and conditions applicable to the SEG-derived implementation and any other third-party material. The original SEG source has its own provenance and is not included in this repository. The CeCILL licence text and applicable notices must be added after this review; the current statement is a planned licence and does not resolve third-party rights.
+The project author has selected **CeCILL 2.1** for the BARK contributions, subject to confirmation of the provenance and conditions applicable to the SEG-derived implementation and any other third-party material. The original SEG source has its own provenance and is not included in this repository. A full CeCILL 2.1 `LICENSE` file and appropriate third-party notices are to be added after confirmation of the applicable conditions. This planned licence does not by itself resolve the rights of third-party code or data.
 
 Project-generated data and results are intended to be made available under **CC BY 4.0**, subject to applicable third-party rights. Third-party datasets, including UniProt/Swiss-Prot sequences, and external software remain subject to their own terms. Identify the applicable conditions and notices before redistribution.
 
