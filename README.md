@@ -324,3 +324,20 @@ Alexandre G. de Brevern
 Email: [alexandre.debrevern@u-pariscite.fr](mailto:alexandre.debrevern@u-pariscite.fr)
 
 The repository is [alexdb27/BARK](https://github.com/alexdb27/BARK), with a link from [DSIMB](https://github.com/DSIMB) planned.
+
+
+## FAIR principles
+
+BARK is developed and shared with the aim of following the FAIR principles: **Findable, Accessible, Interoperable and Reusable**. The project applies these principles to the dataset and, where appropriate, to the research software in line with FAIR4RS.
+
+- **Findable:** The BARK repository provides a project description and citation metadata. The per-window dataset has the persistent identifier [10.5281/zenodo.25394912](https://doi.org/10.5281/zenodo.25394912).
+- **Accessible:** The code, documentation and results are distributed through the GitHub repository, and the large window-score table is made available through the Zenodo record, subject to the visibility and access settings of each resource. This README describes how to retrieve and reconstruct the input files.
+- **Interoperable:** Protein sequences and tabular data use widely used formats such as FASTA and TSV. The analysis uses documented Python and R workflows; external tools and environment requirements are described above.
+- **Reusable:** The repository provides the analysis scripts, provenance, parameters, tested software versions, reproduction checks and citation information. CeCILL 2.1 is planned for the BARK contributions and CC BY 4.0 for project-generated data, subject to confirmation of applicable rights and third-party conditions as described in the Licensing section.
+
+These measures support FAIRness, but do not constitute an independent assessment or certification. Final licence notices and the conditions for third-party materials remain to be confirmed.
+
+### References
+
+1. Wilkinson MD, Dumontier M, Aalbersberg IJJ, et al. The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data*. 2016;3:160018. [https://doi.org/10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18)
+2. Barker M, Chue Hong NP, Katz DS, et al. Introducing the FAIR Principles for research software. *Scientific Data*. 2022;9:622. [https://doi.org/10.1038/s41597-022-01710-x](https://doi.org/10.1038/s41597-022-01710-x)
