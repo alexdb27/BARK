@@ -4,7 +4,7 @@
 
 # BARK: Background-Aware Compositional Bias Detection in Protein Sequences
 
-**Project stabilization and testing date:** 19 December 2026.
+**Project stabilization and testing date:** 21 December 2026.
 
 The BARK logo was created from a photograph of Snoopy, our wire-haired dachshund. Follow Snoopy on [Instagram](https://www.instagram.com/snoopy_le_teckel).
 
@@ -175,6 +175,13 @@ python additional_scripts/script_aa.py -i DATA/03-swissprot30_rep_seq_clean.fast
   --len-out DATA/04-swissprot30_rep_seq_clean_lengths.tsv \
   > DATA/04-follow.txt
 ```
+
+## additional analysis: SP30nr amino-acid frequencies and AAindex1 analysis
+
+The [`freqaa/`](freqaa/README.md) directory provides a supplementary analysis of the amino-acid background used in the BARK study. It first compares the amino-acid frequencies of the full reviewed Swiss-Prot dataset with those of **SP30nr**, the representative set obtained at a 30% sequence-identity threshold. It then compares the SP30nr frequencies with published amino-acid scales in AAindex1.
+
+The analysis reports Pearson and Spearman correlations across the 20 standard amino-acid types and groups the scales according to AAontology and the historical Tomii and Kanehisa classification. It generates tables and figures; the [directory README](freqaa/README.md) provides the requirements, input data, execution instructions and interpretation limits.
+
 
 ### 5. Run the external SEG program
 
