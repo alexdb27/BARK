@@ -1,0 +1,554 @@
+scale_id	category	subcategory
+CEDJ970102	Composition	AA composition
+NAKH900101	Composition	AA composition
+JOND920101	Composition	AA composition
+CEDJ970104	Composition	AA composition
+FUKS010112	Composition	AA composition
+NAKH920104	Composition	AA composition
+NAKH920106	Composition	AA composition
+NAKH920101	Composition	AA composition
+CEDJ970101	Composition	AA composition
+JUKT750101	Composition	AA composition
+NAKH920103	Composition	AA composition
+DAYM780101	Composition	AA composition
+FUKS010110	Composition	AA composition
+JUNJ780101	Composition	AA composition
+CEDJ970103	Composition	Membrane proteins (MPs)
+NAKH920107	Composition	AA composition
+CEDJ970105	Composition	AA composition
+KUMS000102	Composition	AA composition
+NAKH900102	Composition	AA composition
+FUKS010109	Composition	AA composition
+NAKH900109	Composition	Membrane proteins (MPs)
+NAKH920102	Composition	AA composition
+FUKS010111	Composition	AA composition
+KUMS000101	Composition	AA composition
+CHAM830108	Energy	Charge
+KUMS000104	Composition	Membrane proteins (MPs)
+MCMT640101	Polarity	Amphiphilicity
+FUKS010106	Composition	Membrane proteins (MPs)
+NAKH900107	Composition	Membrane proteins (MPs)
+FUKS010105	Composition	Membrane proteins (MPs)
+KUMS000103	Composition	AA composition
+FUKS010108	Composition	Membrane proteins (MPs)
+NAKH900103	Composition	Membrane proteins (MPs)
+FUKS010107	Composition	Membrane proteins (MPs)
+KARS160117	Shape	Side chain length
+DIGM050101	Composition	AA composition (surface)
+SUYM030101	Conformation	π-helix
+RACS820105	Conformation	β-sheet
+FUKS010104	Composition	AA composition (surface)
+FUKS010102	Composition	AA composition (surface)
+ZASB820101	Polarity	Amphiphilicity
+NAKH900105	Composition	Mitochondrial proteins
+HUTJ700101	Energy	Unclassified (Energy)
+KARS160121	Shape	Graph (1. eigenvalue)
+RADA880103	Energy	Non-bonded energy
+FUKS010103	Composition	AA composition (surface)
+FASG760101	ASA/Volume	Volume
+CHAM820101	Polarity	Amphiphilicity
+OOBM770104	Energy	Non-bonded energy
+KARS160103	Shape	Side chain length
+KARS160116	Shape	Side chain length
+WILM950103	Polarity	Hydrophobicity (interface)
+ANDN920101	Structure-Activity	Backbone-dynamics (-CH)
+CHAM830105	Shape	Side chain length
+KARS160115	Shape	Side chain length
+ROSG850101	ASA/Volume	Volume
+VINM940103	Structure-Activity	Flexibility
+WEBA780101	Others	Mutability
+KARS160114	Shape	Side chain length
+NAKH900112	Composition	Membrane proteins (MPs)
+NAKH900111	Composition	Membrane proteins (MPs)
+KARS160113	Shape	Side chain length
+OOBM770105	Energy	Non-bonded energy
+KARS160102	Shape	Side chain length
+NAKH920105	Composition	Membrane proteins (MPs)
+BUNA790102	Structure-Activity	Backbone-dynamics (-CH)
+FUKS010101	Composition	AA composition (surface)
+QIAN880129	Conformation	Unclassified (Conformation)
+KARP850103	Structure-Activity	Flexibility (2 rigid neighbors)
+KARP850101	Structure-Activity	Flexibility
+FAUJ880103	ASA/Volume	Volume
+SNEP660103	Others	PC 3
+FAUJ880106	Shape	Side chain length
+KARS160101	Shape	Side chain length
+VINM940102	Structure-Activity	Flexibility
+KARS160104	Shape	Side chain length
+LEVM760107	Polarity	Amphiphilicity
+KARP850102	Structure-Activity	Flexibility
+HUTJ700102	Energy	Entropy
+BHAR880101	Structure-Activity	Flexibility
+KARS160105	Shape	Side chain length
+OOBM850105	Structure-Activity	Flexibility
+PARS000102	Structure-Activity	Flexibility
+WOLS870102	Others	PC 3
+KARS160119	Shape	Graph (1. eigenvalue)
+CHOC760101	ASA/Volume	Volume
+CIDH920102	Polarity	Hydrophobicity
+KARS160107	Shape	Side chain length
+QIAN880127	Conformation	Coil (N-term)
+NAKH920108	Composition	Membrane proteins (MPs)
+KARS160106	Shape	Side chain length
+PRAM820102	Shape	Shape and Surface
+PRAM820103	Shape	Shape and Surface
+ROBB790101	Polarity	Hydrophobicity
+CASG920101	Polarity	Hydrophobicity (surrounding)
+CIDH920101	Polarity	Hydrophobicity
+CHOC750101	ASA/Volume	Volume
+VINM940101	Structure-Activity	Flexibility
+RACS820107	Conformation	β-turn (C-term)
+BAEK050101	Conformation	β-strand
+GARJ730101	Polarity	Amphiphilicity
+VASM830102	Energy	Non-bonded energy
+CHAM830106	Shape	Side chain length
+PONJ960101	ASA/Volume	Volume
+MITS020101	Polarity	Amphiphilicity
+PARS000101	Structure-Activity	Flexibility
+TSAJ990101	ASA/Volume	Volume
+TSAJ990102	ASA/Volume	Volume
+SUEM840102	Structure-Activity	Unclassified (Structure-Activity)
+CHAM820102	Polarity	Hydrophobicity (interface)
+KRIW790103	ASA/Volume	Volume
+LEVM760105	Shape	Side chain length
+LEVM760102	Shape	Side chain length
+ROBB760111	Conformation	β-turn (C-term)
+ZHOH040101	Structure-Activity	Stability
+VASM830103	Conformation	Unclassified (Conformation)
+WERD780101	ASA/Volume	Buried
+GOLD730102	ASA/Volume	Volume
+GUYH850102	Composition	MPs (anchor)
+HARY940101	ASA/Volume	Volume
+BIGC670101	ASA/Volume	Volume
+OOBM850102	Conformation	Unclassified (Conformation)
+PALJ810111	Conformation	β-sheet
+GRAR740103	ASA/Volume	Volume
+WIMW960101	Polarity	Hydrophobicity
+KRIW710101	Structure-Activity	Flexibility
+LEVM760106	ASA/Volume	Volume
+DAYM780201	Others	Mutability
+OOBM770103	Composition	MPs (anchor)
+JOND920102	Others	Mutability
+RADA880106	ASA/Volume	Volume
+FASG760104	Polarity	Unclassified (Polarity)
+KARS160108	Shape	Graph (1. eigenvalue)
+KRIW790101	Structure-Activity	Flexibility
+CIDH920105	Polarity	Hydrophobicity
+ZHOH040103	ASA/Volume	Buried
+BIOV880101	ASA/Volume	Buried
+QIAN880103	Conformation	α-helix (α-proteins)
+KARS160111	Shape	Graph (1. eigenvalue)
+LIFS790103	Conformation	β-strand
+KARS160112	Shape	Graph (2. eigenvalue)
+RICJ880111	Conformation	π-helix
+FAUJ880104	Shape	Side chain length
+WOLS870103	Others	PC 4
+KARS160110	Shape	Unclassified (Shape)
+RACS820103	Conformation	Unclassified (Conformation)
+MIYS990104	Composition	MPs (anchor)
+BIOV880102	ASA/Volume	Buried
+NISK860101	ASA/Volume	Partial specific volume
+FODM020101	Conformation	π-helix
+ROSG850102	Polarity	Amphiphilicity (α-helix)
+RADA880108	Polarity	Hydrophobicity
+HOPT810101	Polarity	Hydrophilicity
+RACS820113	Shape	Unclassified (Shape)
+KARS160109	Shape	Graph (1. eigenvalue)
+LEVM760101	Polarity	Hydrophilicity
+ISOY800102	Conformation	β-strand
+FASG890101	Polarity	Hydrophilicity
+MIYS990105	Composition	MPs (anchor)
+LEVM760104	Shape	Shape and Surface
+KRIW790102	Structure-Activity	Flexibility (2 rigid neighbors)
+MEIH800101	Shape	Reduced distance
+JOND750101	Polarity	Hydrophobicity
+ARGP820101	Polarity	Hydrophobicity
+MEEJ810101	Polarity	Hydrophobicity
+DAWD720101	ASA/Volume	Volume
+QIAN880128	Conformation	Coil (N-term)
+NADH010106	Polarity	Hydrophobicity (surrounding)
+ROBB760108	Conformation	β-turn (C-term)
+BASU050102	Structure-Activity	Stability
+NISK800101	ASA/Volume	Buried
+ZHOH040102	Structure-Activity	Stability
+FASG760103	Others	Unclassified (Others)
+SNEP660104	Others	PC 4
+COHE430101	ASA/Volume	Partial specific volume
+FAUJ830101	Polarity	Hydrophobicity
+PALJ810108	Conformation	α-helix (α-proteins)
+BEGF750103	Conformation	β-turn
+NOZY710101	Polarity	Hydrophobicity
+MIYS850101	Polarity	Hydrophobicity
+MEEJ800102	Polarity	Hydrophobicity
+PONP800106	Polarity	Hydrophobicity (surrounding)
+CHOP780215	Conformation	β-turn (C-term)
+CIDH920104	Polarity	Hydrophobicity
+PONP800102	Polarity	Hydrophobicity (surrounding)
+MIYS990103	Composition	MPs (anchor)
+COSI940101	Energy	Electron-ion interaction pot.
+VELV850101	Energy	Electron-ion interaction pot.
+QIAN880101	Conformation	Unclassified (Conformation)
+PONP800103	Polarity	Hydrophobicity (surrounding)
+GUYH850101	Composition	MPs (anchor)
+PALJ810110	Conformation	β-sheet
+NADH010104	Polarity	Hydrophobicity
+NADH010105	Polarity	Hydrophobicity (surrounding)
+MAXF760102	Conformation	β-strand
+KIDA850101	Polarity	Hydrophilicity
+RACS770101	Shape	Reduced distance
+GEOR030104	Conformation	Linker (6-14 AA)
+QIAN880115	Conformation	β-sheet (N-term)
+AURR980111	Conformation	α-helix
+BUNA790103	Structure-Activity	Backbone-dynamics (-NH)
+MEEJ810102	Polarity	Hydrophobicity
+CORJ870101	Polarity	Amphiphilicity (α-helix)
+ROBB760110	Conformation	β-turn
+OOBM770102	Energy	Entropy
+PONP800101	Polarity	Hydrophobicity (surrounding)
+AURR980115	Conformation	α-helix (C-term)
+EISD860101	Polarity	Hydrophobicity
+MAXF760105	Conformation	α-helix (left-handed)
+AURR980110	Conformation	α-helix
+CHOP780206	Conformation	α-helix (N-cap)
+JOND750102	Polarity	Unclassified (Polarity)
+RADA880102	Polarity	Hydrophobicity
+NADH010107	Polarity	Unclassified (Polarity)
+GEIM800102	Conformation	α-helix (α-proteins)
+CIDH920103	Polarity	Hydrophobicity
+RICJ880112	Conformation	α-helix
+ISOY800106	Conformation	α-helix (C-term, out)
+CORJ870106	Polarity	Amphiphilicity (α-helix)
+FAUJ880101	Shape	Steric parameter
+CRAJ730103	Conformation	β-turn
+GEIM800109	Conformation	β-turn (N-term)
+QIAN880120	Conformation	β-sheet
+SNEP660101	Others	PC 1
+ROBB760113	Conformation	β-turn
+TANS770105	Conformation	β-turn (C-term)
+RICJ880107	Conformation	π-helix
+NADH010103	Polarity	Hydrophobicity
+AURR980104	Conformation	α-helix (N-cap)
+RICJ880110	Conformation	α-helix (C-term)
+CHOP780202	Conformation	β-sheet
+CHOP780212	Conformation	β-sheet (C-term)
+AURR980119	Conformation	α-helix (C-term, out)
+MUNV940103	Energy	Free energy (folding)
+TAKK010101	Structure-Activity	Stability
+QIAN880116	Conformation	β-sheet (N-term)
+KOEP990102	Conformation	β-sheet (N-term)
+MAXF760106	Conformation	α-helix (C-term, out)
+BEGF750102	Conformation	β-sheet
+PALJ810107	Conformation	α-helix (α-proteins)
+QIAN880121	Conformation	β-sheet
+RADA880105	Energy	Free energy (unfolding)
+PLIV810101	ASA/Volume	Partial specific volume
+LIFS790101	Conformation	β-strand
+PONP930101	Polarity	Hydrophobicity
+MEIH800102	Shape	Reduced distance
+RACS770102	Shape	Reduced distance
+TANS770104	Conformation	β-turn (N-term)
+PARJ860101	Others	PC 5
+KIMC930101	Conformation	α-helix (left-handed)
+RACS820104	Conformation	Unclassified (Conformation)
+FASG760105	Polarity	Unclassified (Polarity)
+ISOY800104	Conformation	β-turn (N-term)
+GRAR740102	Polarity	Hydrophilicity
+RACS820111	Conformation	β-strand
+PONP800108	Polarity	Hydrophobicity (surrounding)
+CORJ870105	Polarity	Amphiphilicity (α-helix)
+RACS820114	Shape	Graph (2. eigenvalue)
+SNEP660102	Others	PC 2
+PRAM900104	Conformation	β-turn
+CHOP780209	Conformation	β-sheet
+GEIM800110	Conformation	Coil
+PALJ810103	Conformation	β-sheet
+SIMZ760101	Polarity	Hydrophobicity
+QIAN880114	Conformation	β-sheet (N-term)
+PALJ810116	Conformation	β-turn
+WOEC730101	Polarity	Hydrophilicity
+GOLD730101	Polarity	Hydrophobicity
+CORJ870102	Polarity	Amphiphilicity (α-helix)
+BEGF750101	Conformation	α-helix
+BASU050103	ASA/Volume	Partial specific volume
+KARS160118	Shape	Unclassified (Shape)
+ISOY800103	Conformation	β-turn
+SWER830101	Polarity	Hydrophobicity
+LEVM780103	Conformation	β-turn
+RACS770103	ASA/Volume	Accessible surface area (ASA)
+NAGK730102	Conformation	β-sheet
+TANS770103	Conformation	β-strand
+MAXF760103	Conformation	β/α-bridge
+ROBB760105	Conformation	β-strand
+MEIH800103	Polarity	Amphiphilicity (α-helix)
+MIYS990102	Composition	MPs (anchor)
+DESM900101	Polarity	Amphiphilicity (α-helix)
+PALJ810104	Conformation	β-sheet
+GEOR030102	Conformation	Linker (>14 AA)
+GEIM800106	Conformation	β-strand
+ROBB760106	Conformation	β-sheet
+KOEP990101	Conformation	α-helix (left-handed)
+CHOP780213	Conformation	β-turn (N-term)
+MIYS990101	Composition	MPs (anchor)
+AURR980105	Conformation	α-helix (N-cap)
+CORJ870108	Polarity	Hydrophilicity
+ROSM880103	Structure-Activity	Backbone-dynamics (-CH)
+FAUJ880108	Energy	Electron-ion interaction pot.
+NAKH900113	Composition	Unclassified (Composition)
+ROBB760107	Conformation	Coil (C-term)
+WOLR790101	Polarity	Hydrophobicity (surrounding)
+GEIM800103	Conformation	Unclassified (Conformation)
+LEVM780106	Conformation	β-turn
+SUEM840101	Structure-Activity	Stability (helix-coil)
+ROBB760104	Conformation	α-helix (C-term)
+HUTJ700103	Energy	Entropy
+MANP780101	Polarity	Hydrophobicity (surrounding)
+CHAM830107	Energy	Charge (negative)
+RACS820112	Conformation	Unclassified (Conformation)
+WOLR810101	Polarity	Hydrophobicity (surrounding)
+CORJ870107	Polarity	Amphiphilicity (α-helix)
+GEIM800111	Conformation	Coil
+DESM900102	Polarity	Amphiphilicity (α-helix)
+GEOR030101	Conformation	Linker (>14 AA)
+ZIMJ680102	ASA/Volume	Partial specific volume
+TANS770109	Conformation	α-helix (left-handed)
+PTIO830102	Structure-Activity	Stability
+NADH010102	Polarity	Hydrophobicity
+MUNV940104	Energy	Free energy (folding)
+QIAN880102	Conformation	α-helix (N-term)
+CHOP780208	Conformation	β-sheet
+JANJ790101	ASA/Volume	Buried
+CHOC760104	ASA/Volume	Buried
+GEOR030108	Structure-Activity	Stability (helix-coil)
+FAUJ880107	Structure-Activity	Stability
+PRAM820101	Shape	Reduced distance
+QIAN880134	Conformation	Coil
+LEVM780105	Conformation	β-sheet
+RICJ880117	Conformation	Unclassified (Conformation)
+GEIM800108	Conformation	Coil
+RICJ880114	Conformation	Unclassified (Conformation)
+NAKH900106	Composition	Mitochondrial proteins
+VINM940104	Structure-Activity	Flexibility (2 rigid neighbors)
+PUNT030102	Composition	MPs (anchor)
+NAKH900104	Composition	Mitochondrial proteins
+WERD780102	Energy	Unclassified (Energy)
+FAUJ880112	Energy	Charge (negative)
+TANS770101	Conformation	α-helix
+FAUJ880113	Polarity	Unclassified (Polarity)
+WOLS870101	Others	PC 5
+GEOR030107	Conformation	Linker (>14 AA)
+RICJ880116	Conformation	α-helix (C-term, out)
+MUNV940102	Energy	Free energy (folding)
+GUOD860101	Polarity	Hydrophobicity
+FINA910101	Conformation	α-helix (N-cap)
+RICJ880115	Conformation	α-helix (left-handed)
+JANJ790102	Energy	Free energy (unfolding)
+AURR980106	Conformation	α-helix (N-term)
+RICJ880108	Conformation	Unclassified (Conformation)
+PALJ810114	Conformation	β-turn
+QIAN880126	Conformation	β-sheet (C-term)
+CORJ870103	Polarity	Amphiphilicity (α-helix)
+FASG760102	Others	Unclassified (Others)
+FAUJ880110	Polarity	Hydrophilicity
+KANM800102	Conformation	β-sheet
+QIAN880105	Conformation	α-helix
+ROBB760109	Conformation	β-turn (N-term)
+YUTK870102	Energy	Free energy (unfolding)
+BASU050101	ASA/Volume	Partial specific volume
+GEIM800105	Conformation	β-strand
+MUNV940105	Energy	Free energy (folding)
+GEIM800107	Conformation	β-strand
+RACS820106	Conformation	β-turn
+AURR980118	Conformation	Linker (6-14 AA)
+BLAS910101	Polarity	Hydrophobicity (surrounding)
+CHOP780216	Conformation	β-turn
+ISOY800107	Conformation	Unclassified (Conformation)
+CHOP780203	Conformation	β-turn
+TANS770102	Conformation	α-helix (C-term, out)
+GRAR740101	Composition	Unclassified (Composition)
+JANJ780103	ASA/Volume	Accessible surface area (ASA)
+AURR980102	Conformation	Linker (6-14 AA)
+ROSM880101	Polarity	Hydrophilicity
+AURR980101	Conformation	Linker (6-14 AA)
+QIAN880125	Conformation	β-sheet (C-term)
+PALJ810112	Conformation	β-sheet
+GUYH850104	ASA/Volume	Accessible surface area (ASA)
+PALJ810105	Conformation	β-turn
+CORJ870104	Polarity	Amphiphilicity (α-helix)
+NAKH900108	Composition	Mitochondrial proteins
+RICJ880103	Conformation	α-helix (N-cap)
+QIAN880119	Conformation	β-sheet
+VASM830101	Conformation	Unclassified (Conformation)
+EISD860103	Polarity	Hydrophobicity
+GEOR030106	Conformation	Linker (6-14 AA)
+OOBM770101	Polarity	Hydrophilicity
+RACS820102	Conformation	α-helix (α-proteins)
+HOPA770101	Polarity	Hydrophilicity
+AURR980116	Conformation	α-helix (C-cap)
+QIAN880133	Conformation	Coil
+QIAN880132	Conformation	Coil
+PUNT030101	Composition	MPs (anchor)
+RICJ880109	Conformation	α-helix
+KUHL950101	Polarity	Hydrophilicity
+QIAN880110	Conformation	α-helix
+NAKH900110	Polarity	Amphiphilicity (α-helix)
+QIAN880117	Conformation	Unclassified (Conformation)
+FINA910103	Conformation	α-helix (C-cap)
+CHOP780201	Conformation	α-helix
+RICJ880113	Conformation	α-helix (C-cap)
+FINA770101	Structure-Activity	Stability (helix-coil)
+RACS820101	Conformation	β-sheet (N-term)
+ISOY800108	Conformation	α-helix (left-handed)
+ZIMJ680105	Others	PC 2
+MEEJ800101	Polarity	Hydrophobicity
+JANJ780102	ASA/Volume	Buried
+PALJ810106	Conformation	β-turn
+RICJ880105	Conformation	α-helix (N-term)
+QIAN880136	Conformation	Coil (C-term)
+RACS820110	Conformation	β-turn
+QIAN880138	Conformation	Coil (C-term)
+MONM990201	Conformation	β-turn (TM helix)
+PALJ810113	Conformation	α-helix (left-handed)
+ENGD860101	Polarity	Hydrophilicity
+NADH010101	Polarity	Hydrophobicity (surrounding)
+PRAM900101	Polarity	Hydrophilicity
+BULH740101	Composition	MPs (anchor)
+KYTJ820101	Polarity	Hydrophobicity
+ROBB760112	Conformation	Coil
+FAUJ880111	Energy	Charge (positive)
+QIAN880107	Conformation	α-helix
+LIFS790102	Conformation	β-strand
+QIAN880111	Conformation	α-helix (C-term)
+AURR980120	Conformation	Unclassified (Conformation)
+PONP800105	Polarity	Hydrophobicity (surrounding)
+ONEK900101	Others	Unclassified (Others)
+PTIO830101	Structure-Activity	Stability (helix-coil)
+PALJ810102	Conformation	α-helix
+WERD780103	Energy	Unclassified (Energy)
+ROSM880102	Polarity	Hydrophilicity
+PONP800107	ASA/Volume	Partial specific volume
+FAUJ880102	Shape	Steric parameter
+QIAN880118	Conformation	β-sheet
+BULH740102	ASA/Volume	Partial specific volume
+WARP780101	ASA/Volume	Buried
+ROBB760102	Conformation	α-helix (N-term)
+CRAJ730101	Conformation	α-helix
+JANJ780101	ASA/Volume	Accessible surface area (ASA)
+QIAN880108	Conformation	α-helix
+LEVM780102	Conformation	β-sheet
+PRAM900103	Conformation	β-sheet
+TANS770107	Conformation	α-helix (left-handed)
+JURD980101	Polarity	Hydrophobicity
+MAXF760104	Conformation	α-helix (left-handed)
+WERD780104	Energy	Unclassified (Energy)
+MAXF760101	Conformation	α-helix
+PALJ810115	Conformation	β-turn
+JACR890101	Polarity	Hydrophobicity (surrounding)
+LAWE840101	Polarity	Hydrophobicity
+MUNV940101	Energy	Free energy (folding)
+AURR980109	Conformation	α-helix
+QIAN880135	Conformation	Coil
+RICJ880104	Conformation	Unclassified (Conformation)
+CHOP780210	Conformation	β-turn (N-term)
+KARS160122	Shape	Graph (2. eigenvalue)
+QIAN880137	Conformation	Coil (C-term)
+WILM950104	Polarity	Unclassified (Polarity)
+QIAN880104	Conformation	α-helix
+QIAN880109	Conformation	α-helix
+LEVM760103	Shape	Steric parameter
+RICJ880101	Conformation	α-helix (N-term, out)
+RICJ880102	Conformation	α-helix (N-term, out)
+ARGP820102	Polarity	Amphiphilicity (α-helix)
+ISOY800105	Conformation	β-sheet (C-term)
+GEIM800104	Conformation	α-helix
+CRAJ730102	Conformation	β-sheet
+GEOR030105	Conformation	Coil (N-term)
+NAGK730103	Conformation	Coil
+KANM800101	Conformation	α-helix
+QIAN880113	Conformation	π-helix
+KHAG800101	Others	Unclassified (Others)
+OOBM850101	Structure-Activity	Stability
+QIAN880130	Conformation	Coil
+AURR980114	Conformation	α-helix (C-term)
+RADA880104	Energy	Free energy (unfolding)
+CHOP780204	Conformation	α-helix (N-term)
+TANS770108	Conformation	β/α-bridge
+OLSK800101	ASA/Volume	Buried
+KANM800104	Conformation	β-strand
+CHAM830101	Conformation	Coil
+AURR980113	Conformation	α-helix
+OOBM850104	Polarity	Hydrophilicity
+BURA740101	Conformation	α-helix
+VENT840101	Others	Unclassified (Others)
+QIAN880106	Conformation	α-helix
+KARS160120	Shape	Unclassified (Shape)
+OOBM850103	Energy	Unclassified (Energy)
+FINA910104	Conformation	α-helix (C-cap)
+CHAM830103	Shape	Steric parameter
+EISD840101	Polarity	Hydrophobicity
+ARGP820103	ASA/Volume	Buried
+ONEK900102	Conformation	Linker (>14 AA)
+GUYH850105	ASA/Volume	Accessible surface area (ASA)
+QIAN880124	Conformation	β-sheet (C-term)
+CHAM810101	Shape	Steric parameter
+QIAN880112	Conformation	α-helix (C-term)
+RADA880101	Polarity	Hydrophobicity
+LEVM780101	Conformation	α-helix
+PRAM900102	Conformation	α-helix
+NAGK730101	Conformation	α-helix
+COWR900101	Polarity	Hydrophobicity (surrounding)
+PALJ810109	Conformation	α-helix
+ROBB760101	Conformation	α-helix
+CHOC760103	ASA/Volume	Buried
+ROBB760103	Conformation	α-helix
+QIAN880123	Conformation	Unclassified (Conformation)
+RACS820108	Conformation	α-helix
+AURR980112	Conformation	α-helix
+PONP800104	Polarity	Hydrophobicity (surrounding)
+QIAN880122	Conformation	β-strand
+RACS820109	Conformation	α-helix (left-handed)
+CHOP780101	Conformation	β-turn
+KLEP840101	Energy	Charge
+LEVM780104	Conformation	α-helix
+TANS770106	Conformation	β-turn (TM helix)
+GEIM800101	Conformation	α-helix
+YUTK870104	Energy	Free energy (unfolding)
+FINA910102	Conformation	Linker (>14 AA)
+TANS770110	Conformation	β-turn
+CHOP780207	Conformation	Coil
+AURR980108	Conformation	α-helix
+YUTK870101	Energy	Free energy (unfolding)
+WILM950102	Polarity	Hydrophobicity
+CHOC760102	ASA/Volume	Accessible surface area (ASA)
+QIAN880131	Conformation	Coil
+ZIMJ680101	Polarity	Hydrophobicity
+BURA740102	Conformation	β-strand
+CHAM830104	Shape	Side chain length
+FAUJ880105	Shape	Steric parameter
+FAUJ880109	Energy	Isoelectric point
+PALJ810101	Conformation	α-helix
+BROC820102	Polarity	Hydrophobicity
+GEOR030109	Conformation	Linker (>14 AA)
+CHAM830102	Conformation	Unclassified (Conformation)
+AURR980117	Conformation	α-helix (left-handed)
+EISD860102	Energy	Isoelectric point
+WILM950101	Polarity	Hydrophobicity
+AURR980103	Conformation	α-helix (N-term, out)
+CHOP780214	Conformation	β-turn (C-term)
+KANM800103	Conformation	α-helix
+BLAM930101	Conformation	α-helix (C-term)
+BROC820101	Polarity	Hydrophobicity
+RICJ880106	Conformation	α-helix (N-term)
+AURR980107	Conformation	α-helix (N-term)
+LEWP710101	Conformation	β-turn
+VHEG790101	ASA/Volume	Accessible surface area (ASA)
+ISOY800101	Conformation	α-helix
+GEOR030103	Conformation	Linker (6-14 AA)
+CHOP780211	Conformation	β-turn
+RADA880107	Energy	Free energy (unfolding)
+ZIMJ680103	Polarity	Hydrophilicity
+CHOP780205	Conformation	α-helix (C-term)
+ZIMJ680104	Energy	Isoelectric point
+MONM990101	Conformation	β-turn (TM helix)
+QIAN880139	Conformation	Unclassified (Conformation)
+BUNA790101	Structure-Activity	Backbone-dynamics (-NH)
+YUTK870103	Energy	Free energy (unfolding)
